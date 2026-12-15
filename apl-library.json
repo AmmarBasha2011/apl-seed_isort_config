@@ -1,0 +1,20 @@
+{
+  "name": "seed_isort_config",
+  "package": "seed-isort-config",
+  "version": "1.0.0",
+  "title": "مكتبة seed_isort_config للغة APL",
+  "description": "مكتبة seed_isort_config للغة APL. كلمات عربية للغة APL تلف حزمة seed_isort_config.",
+  "entry": "seed_isort_config_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "seed-isort-config"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "seed_isort_config"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-seed_isort_config"
+}
