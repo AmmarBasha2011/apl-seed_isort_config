@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة seed_isort_config للغة APL
 
 مكتبة seed_isort_config للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `seed_isort_config`.
